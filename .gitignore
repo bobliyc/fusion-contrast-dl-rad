@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+dataset/
+checkpoints/
+runs/
+cam_results/
+*.zip
+*.pth
+*.pt
+*.svs
+*.ndpi
+*.tif
+*.tiff
+*.ome.tif
+*.ome.tiff

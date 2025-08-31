@@ -1,0 +1,2 @@
+alpha,loss,penalty,Seed,Model
+0.06343223876650132,log,elasticnet,200,SGD

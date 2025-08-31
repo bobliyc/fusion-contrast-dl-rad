@@ -1,0 +1,15 @@
+Feature Name,Coefficient
+V_original_shape_SurfaceVolumeRatio,0.048737722493165936
+V_original_ngtdm_Busyness,-0.06779736358142709
+V_log-sigma-4-0-mm-3D_glrlm_GrayLevelNonUniformity,-0.0047673462972161705
+V_log-sigma-5-0-mm-3D_firstorder_90Percentile,-0.03306350358085372
+V_wavelet-HLL_glcm_Correlation,-0.018173173898365015
+V_wavelet-HLL_glcm_MCC,-0.10460969164817221
+V_wavelet-HLL_glrlm_LongRunLowGrayLevelEmphasis,0.03971788808226962
+V_wavelet-HHL_glszm_LargeAreaEmphasis,-0.0034780321134862415
+V_wavelet-HHL_glszm_SizeZoneNonUniformityNormalized,-0.026703701713828285
+V_wavelet-HHH_firstorder_Mean,0.03727241277612527
+V_wavelet-HHH_gldm_LargeDependenceEmphasis,-0.03552569920165133
+V_wavelet-HHH_glszm_ZoneVariance,-0.021894633884221262
+V_wavelet-LLL_gldm_DependenceNonUniformityNormalized,0.06454069670947214
+V_wavelet-LLL_glszm_LargeAreaLowGrayLevelEmphasis,0.054652590882190266

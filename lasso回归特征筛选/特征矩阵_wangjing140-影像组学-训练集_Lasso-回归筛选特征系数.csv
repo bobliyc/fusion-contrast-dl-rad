@@ -1,0 +1,16 @@
+Feature Name,Coefficient
+original_shape_Flatness,0.03628489882468623
+original_shape_Sphericity,-0.19534118722233712
+original_glcm_ClusterShade,-0.052073309170130304
+original_glrlm_ShortRunHighGrayLevelEmphasis,0.016215053029674163
+log-sigma-1-0-mm-3D_firstorder_Median,-0.05997473552588478
+log-sigma-1-0-mm-3D_glcm_ClusterShade,0.025481439178952056
+log-sigma-1-0-mm-3D_glcm_Idmn,0.060393685477405035
+log-sigma-1-0-mm-3D_glcm_Imc2,0.030129694422722297
+log-sigma-2-0-mm-3D_firstorder_Maximum,0.003219560671698916
+log-sigma-2-0-mm-3D_glszm_SizeZoneNonUniformityNormalized,-0.04825466147848634
+log-sigma-2-0-mm-3D_glszm_ZoneEntropy,0.10758164716183333
+log-sigma-3-0-mm-3D_firstorder_Maximum,0.02137145649915654
+log-sigma-3-0-mm-3D_gldm_DependenceNonUniformity,-0.06814778654120121
+log-sigma-3-0-mm-3D_glrlm_LongRunHighGrayLevelEmphasis,-0.04779856360473767
+log-sigma-3-0-mm-3D_glszm_SmallAreaEmphasis,-0.07500912119106344
